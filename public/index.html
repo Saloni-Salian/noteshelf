@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NoteShelf</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar" id="topbar" hidden>
+      <a class="brand" href="#/catalogue">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4v16H4zM10 4h4v16h-4zM16.5 4.6l3.8-1 4 15.5-3.8 1z" transform="scale(.92) translate(0 1)"/></svg>
+        NoteShelf
+      </a>
+      <nav>
+        <a href="#/catalogue" data-nav="catalogue">Catalogue</a>
+        <a href="#/shelf" data-nav="shelf">My shelf</a>
+        <a href="#/new" data-nav="new">Add notes</a>
+      </nav>
+      <div class="topbar-right">
+        <div class="bell-wrap">
+          <button class="icon-btn" id="bell" aria-label="Notifications" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22Zm7-6V11a7 7 0 0 0-5.5-6.84V3a1.5 1.5 0 0 0-3 0v1.16A7 7 0 0 0 5 11v5l-2 2v1h18v-1Z"/></svg>
+            <span class="badge" id="bell-count" hidden></span>
+          </button>
+          <div class="dropdown" id="notif-panel" hidden></div>
+        </div>
+        <span class="who" id="who"></span>
+        <button class="link-btn" id="logout">Sign out</button>
+      </div>
+    </header>
+    <main id="app"></main>
+    <div class="toast" id="toast" role="status" hidden></div>
+    <script src="/app.js"></script>
+  </body>
+</html>
